@@ -1,6 +1,6 @@
-### Post 2.4.5
+### Starting with 3.0.0 
 
-There are two methodologies for defining how to add attributes to the Xrm context.  The bare basic (where only the name is optional):
+There are two methodologies for defining how to add attributes to the Xrm context.  The bare basic (where only the name is required):
 
 ```javascript
 const stringAttribute = XrmMockGenerator.Attribute.createString("firstname", "Joe");
