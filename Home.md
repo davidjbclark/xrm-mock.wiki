@@ -9,3 +9,9 @@
 Streamline unit testing of client-side scripts for Dynamics 365 by:
 * understanding the Xrm object model and generating a fake implementation using default values
 * providing control to modify a fake Xrm object to closely match your real implementation in Dynamics
+
+## Usage
+
+* [Initialise a global Xrm object](https://github.com/camelCaseDave/xrm-mock#usage)
+* [Add form attributes](https://github.com/camelCaseDave/xrm-mock/wiki/Adding-Attributes)
+* [Test with calls to the Web API](https://github.com/camelCaseDave/xrm-mock/wiki/Web-API)
