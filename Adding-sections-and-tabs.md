@@ -27,7 +27,7 @@ sections =
 tab = XrmMockGenerator.Tab.createTab("tabLogicalName", "Tab Label", isTabVisible, "expanded", tabParent, sections);
 ```
 
-### 3. Example
+## Examples
 
 The following examples use [Vitest](https://vitest.dev/) to mock the relevant functions.
 
