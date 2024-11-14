@@ -67,3 +67,20 @@ const stringAttribute = XrmMockGenerator.Attribute.createString({
   name: "header_emailaddress1",
 }]);
 ```
+
+### 2.  **Basic Control** methodology :
+```javascript
+// This example creates an attribute with the given properties, and then creates a related control.
+
+// Create the attribute for hideable_field and the associated control
+const dependentAttribute = XrmMockGenerator.Attribute.createString({
+  name: "hideable_field",
+  value: "Test Value",
+});
+
+XrmMockGenerator.Control.createString({
+  name: "hideable_field",
+  attribute: dependentAttribute,
+  visible: true, // Default to visible and expect it to be hidden in the test
+});
+```
