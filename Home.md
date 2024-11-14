@@ -14,4 +14,5 @@ Streamline unit testing of client-side scripts for Dynamics 365 by:
 
 * [Initialise a global Xrm object](https://github.com/camelCaseDave/xrm-mock#usage)
 * [Add form attributes](https://github.com/camelCaseDave/xrm-mock/wiki/Adding-Attributes)
+* [Form and field Notifications](https://github.com/camelCaseDave/xrm-mock/wiki/Notifications)
 * [Test with calls to the Web API](https://github.com/camelCaseDave/xrm-mock/wiki/Web-API)
