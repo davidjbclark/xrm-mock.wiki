@@ -1,6 +1,8 @@
 **xrm-mock** is opinionated and will attempt to default as much of the Xrm context as it can. For example, unless the `isDirty` property is explicitly set during attribute creation, it will assume that `isDirty` should initialise as `false`. The goal of this is to speed up development of unit tests. 
 
-There are two methodologies for defining how to add attributes to the `Xrm` context. If an attribute property needs to set to a value other than what xrm-mock wants to default it to, use option **2**, the **component** methodology. Otherwise, choose option **1**.
+There are three methodologies for defining how to add attributes or controls to the Xrm context. If an attribute property needs to set to a value other than what xrm-mock wants to default it to, use option 2 or 3, the component methodology. Otherwise, choose option 1.
+
+Controls are required to test certain attributes of a field, such as visibility, or if you need test setting a notification against a control.
 
 ### 1. **Basic** methodology where only the attribute's schema name is required:
 
