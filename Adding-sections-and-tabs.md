@@ -33,7 +33,7 @@ The following examples use [Vitest](https://vitest.dev/) to mock the relevant fu
 
 > Please note these tests use JavaScript and not TypeScript like other tests documented in this wiki.
 
-This example demonstrates a basic client-side script running on a Acocunt form in Dynamics. When the form is loaded, the script:
+This example demonstrates a basic client-side script running on a Account form in Dynamics. When the form is loaded, the script:
 
 - gets the value of the toggle field.
 - shows the section if the value of the field is `show`.
