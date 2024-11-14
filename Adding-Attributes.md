@@ -68,7 +68,7 @@ const stringAttribute = XrmMockGenerator.Attribute.createString({
 }]);
 ```
 
-### 2.  **Basic Control** methodology :
+### 3.  **Basic Control** methodology:
 ```javascript
 // This example creates an attribute with the given properties, and then creates a related control.
 
